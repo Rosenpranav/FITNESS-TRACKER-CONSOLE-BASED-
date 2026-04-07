@@ -1,0 +1,15 @@
+class UserRepository:
+    def __init__(self):
+        self.users = []
+
+    def add_user(self, user):
+        self.users.append(user)
+
+    def get_user_by_id(self, user_id):
+        for u in self.users:
+            if u.user_id == user_id:
+                return u
+        return None
+
+    def list_users(self):
+        return self.users
